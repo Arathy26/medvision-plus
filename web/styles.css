@@ -1,0 +1,396 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0a1017;
+  color: #ebf2f5;
+  font:
+    14px/1.45 Inter,
+    system-ui,
+    sans-serif;
+}
+header,
+.toolbar,
+.row,
+.brand,
+.scores {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header {
+  background: #101924;
+  padding: 14px 3vw;
+  border-bottom: 1px solid #243240;
+}
+header span,
+.toolbar span,
+footer,
+p,
+summary {
+  color: #a2b6c6;
+  font-size: 13px;
+}
+.brand {
+  font-size: 22px;
+  letter-spacing: -1px;
+  font-weight: 650;
+  margin-right: 12px;
+}
+.brand i {
+  width: 23px;
+  height: 23px;
+  border: 5px double #67e0c3;
+  border-radius: 7px;
+  transform: rotate(45deg);
+}
+button,
+select {
+  font: inherit;
+  color: #e8f2f7;
+  border: 1px solid #354857;
+  border-radius: 7px;
+  background: #1b2935;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+button:hover,
+select:hover {
+  border-color: #70dbc4;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.upload {
+  margin-left: auto;
+}
+.accent,
+.upload {
+  background: #8de4ca;
+  color: #102722;
+  border-color: transparent;
+  font-weight: 600;
+}
+main {
+  margin: 0 auto;
+  max-width: 1750px;
+  padding: 16px 3vw;
+}
+.toolbar {
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.spacer {
+  flex: 1;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 275px;
+  gap: 15px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(300px, calc((100vh - 195px) / 2)));
+  gap: 9px;
+}
+.grid.single {
+  grid-template-columns: 1fr;
+  grid-template-rows: minmax(510px, calc(100vh - 195px));
+}
+.view,
+aside {
+  position: relative;
+  overflow: hidden;
+  background: #060b10;
+  border: 1px solid #273744;
+  border-radius: 10px;
+}
+.view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+}
+.selected {
+  border-color: #74d7c0;
+}
+.caption {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 15px;
+  z-index: 1;
+  pointer-events: none;
+  text-shadow: 0 1px 3px black;
+}
+.caption span,
+b {
+  font-variant-numeric: tabular-nums;
+}
+.caption span {
+  font-size: 12px;
+  color: #a9c0d1;
+}
+.stage {
+  position: absolute;
+  inset: 26px 5px 25px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: crosshair;
+  container-type: size;
+}
+.image {
+  position: absolute;
+  max-width: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.stage {
+  width: min(calc(100% - 10px), calc(100cqh - 51px));
+  height: min(calc(100% - 51px), calc(100cqw - 10px));
+  margin: auto;
+}
+.view {
+  container-type: size;
+}
+.image canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.vx,
+.hy {
+  position: absolute;
+  background: #63efd48c;
+  pointer-events: none;
+}
+.vx {
+  width: 1px;
+  height: 100%;
+  top: 0;
+}
+.hy {
+  height: 1px;
+  width: 100%;
+  left: 0;
+}
+.surface {
+  position: absolute;
+  inset: 30px 0 0;
+}
+.progress {
+  z-index: 2;
+  max-width: 70%;
+}
+input {
+  accent-color: #79dcc3;
+}
+.view input {
+  position: absolute;
+  bottom: 7px;
+  width: 75%;
+  height: 12px;
+  cursor: pointer;
+}
+aside {
+  align-self: start;
+  background: #111c27;
+  padding: 17px;
+}
+h3 {
+  margin: 0 0 13px;
+  font-size: 15px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #2b3c49;
+  margin: 15px 0;
+}
+.range {
+  display: block;
+  font-size: 13px;
+  margin: 9px 0;
+}
+.range span {
+  display: flex;
+  justify-content: space-between;
+}
+.range b,
+.green {
+  color: #87e3c8;
+}
+.range input {
+  width: 100%;
+  margin: 6px 0 0;
+  height: 12px;
+}
+.row button {
+  flex: 1;
+}
+video {
+  width: 100%;
+  margin-top: 10px;
+  transform: scaleX(-1);
+}
+p {
+  margin: 9px 0;
+}
+summary {
+  cursor: pointer;
+}
+.scores {
+  margin: 13px 0;
+  gap: 25px;
+}
+.scores b {
+  display: block;
+  font-size: 23px;
+}
+.violet {
+  color: #cfb3ff;
+}
+.orange {
+  color: #ffab7b;
+}
+.notice {
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #1b3543;
+}
+footer {
+  margin: 12px 0;
+}
+.toolbar select {
+  font-weight: 600;
+}
+aside select {
+  width: 100%;
+}
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+  header span,
+  .toolbar span {
+    display: none;
+  }
+  .grid {
+    grid-template-rows: repeat(2, 42vw);
+  }
+  .toolbar {
+    gap: 5px;
+  }
+  button,
+  select {
+    font-size: 13px;
+    padding: 8px;
+  }
+  .caption {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 570px) {
+  .grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, 86vw);
+  }
+  .toolbar select {
+    width: 100%;
+  }
+  .grid.single {
+    grid-template-rows: 90vw;
+  }
+}
+.summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 3vw;
+  margin: 0 0 14px;
+  background: linear-gradient(100deg, #132938, #111d2d);
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: 1px solid #284152;
+}
+.summary span {
+  color: #a6bdcd;
+  font-size: 12px;
+}
+.summary strong {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  color: #95f1d9;
+  font-variant-numeric: tabular-nums;
+}
+.summary .row {
+  margin-left: auto;
+}
+.download {
+  background: #99f1d9;
+  border-radius: 7px;
+  padding: 9px 13px;
+  color: #133a34;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.audit {
+  background: #101c28;
+  padding: 18px;
+  border-radius: 10px;
+  border: 1px solid #273744;
+  overflow: auto;
+}
+.scale {
+  background: #253542;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 6px;
+  margin: 6px 0 11px;
+}
+.scale div {
+  height: 100%;
+  background: currentColor;
+}
+.audit .row {
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.audit button {
+  padding: 6px;
+  font-size: 12px;
+}
+.layout:has(.audit) .grid {
+  grid-template-rows: repeat(2, minmax(322px, calc((100vh - 300px) / 2)));
+}
+@media (max-width: 600px) {
+  .summary {
+    padding: 12px;
+    gap: 10px 20px;
+  }
+  .summary strong {
+    font-size: 16px;
+  }
+  .summary .row {
+    margin: 0;
+    width: 100%;
+  }
+  .layout:has(.audit) .grid {
+    grid-template-rows: repeat(4, minmax(330px, 86vw));
+  }
+  .caption {
+    font-size: 11px;
+  }
+}

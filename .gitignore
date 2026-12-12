@@ -1,0 +1,10 @@
+.venv/
+node_modules/
+__pycache__/
+data/
+results/
+research.pt
+*.dcm
+*.nii
+*.nii.gz
+!atlas.nii.gz

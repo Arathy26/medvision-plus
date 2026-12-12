@@ -1,0 +1,9 @@
+fastapi>=0.115,<1
+uvicorn>=0.31,<1
+python-multipart>=0.0.20,<1
+numpy>=1.26,<3
+scipy>=1.13,<2
+nibabel>=5.3,<6
+pydicom>=3.0,<4
+vtk>=9.3,<10
+reportlab>=4,<5

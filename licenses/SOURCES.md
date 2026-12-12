@@ -1,0 +1,6 @@
+# Attributions
+- atlas.nii.gz is the converted MNI ICBM152 2009a symmetric T1 template from Nilearn 0.14.1, mni_icbm152_t1_tal_nlin_sym_09a_converted.nii.gz. Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Distributed under the permission at https://nist.mni.mcgill.ca/icbm-152-nonlinear-atlases-2009/ . Provided as is. Neither the authors nor McGill guarantee suitability or assume liability for loss or injury. Cite Fonov et al., NeuroImage, 2011, doi:10.1016/j.neuroimage.2010.07.033.
+- CT_small.dcm and MR_small.dcm are single-slice test images accessed from the installed pydicom distribution at runtime. https://github.com/pydicom/pydicom
+- MediaPipe Tasks Vision 0.10.21 and its WebAssembly runtimes are from Google under Apache 2.0. Hand Landmarker float16 task v1 from https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task . See https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker .
+- React 18.3.1, React DOM, Scheduler and Three.js r172 are bundled. Their notices are included in this directory.
+- The synthetic generator, U-Net research code and synthetic checkpoint are part of this project.
